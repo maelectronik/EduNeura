@@ -1,4 +1,4 @@
-# 📦 EDUNEuRA-X1
+# 📦 EDUNEURA-X1
 
 **EDUNEURA-X1** es un módulo educativo diseñado para adquirir señales electrofisiológicas (EEG, EMG y ECG) en aplicaciones de investigación y enseñanza. Combina hardware compacto con facilidad de uso y permite la captura, visualización y análisis de datos en tiempo real.
 
