@@ -1,14 +1,14 @@
-# 📦 EDUNUERA-X1
+# 📦 EDUNEuRA-X1
 
-**EDUNUERA-X1** es un módulo educativo diseñado para adquirir señales electrofisiológicas (EEG, EMG y ECG) en aplicaciones de investigación y enseñanza. Combina hardware compacto con facilidad de uso y permite la captura, visualización y análisis de datos en tiempo real.
+**EDUNEURA-X1** es un módulo educativo diseñado para adquirir señales electrofisiológicas (EEG, EMG y ECG) en aplicaciones de investigación y enseñanza. Combina hardware compacto con facilidad de uso y permite la captura, visualización y análisis de datos en tiempo real.
 
 ![Producto](img/parts.png)
 
-EDUNUERA-X1 se ofrece como un **módulo listo para laboratorio educativo**, con documentación completa y soporte técnico disponible.
+EDUNEURA-X1 se ofrece como un **módulo listo para laboratorio educativo**, con documentación completa y soporte técnico disponible.
 
 📲 **¿Quieres adquirir el dispositivo?**
 
-Solicita un módulo directamente por [**WhatsApp**](https://wa.me/593979287659?text=Hola%21+Deseo+adquirir+el+dispositivo+%2AEDUNUERA-X1)
+Solicita un módulo directamente por [**WhatsApp**](https://wa.me/593979287659?text=Hola%21+Deseo+adquirir+el+dispositivo+%2AEDUNEURA-X1)
 
 ---
 
@@ -40,7 +40,7 @@ Solicita un módulo directamente por [**WhatsApp**](https://wa.me/593979287659?t
 
 ## 🔌 Guía rápida de conexión
 
-1. Alimenta la placa **EDUNUERA-X1** con 5V con un cable USB-C.
+1. Alimenta la placa **EDUNEURA-X1** con 5V con un cable USB-C.
 2. Conecta los electrodos a los puntos auxiliares (`V+`, `V-`, `GND`) según el manual.
 3. Conecta la salida al Arduino MEGA (`Vout`, `GND`) según el manual. 
 4. Carga el sketch de ejemplo en Arduino IDE.
