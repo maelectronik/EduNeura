@@ -66,14 +66,14 @@ legend("Ch_1");
 
 ## Créditos y atribución
 
-Este proyecto fue desarrollado por **Estudios MA**.
+Este proyecto fue desarrollado por **MA Electronik**.
 
 Si utilizas este código, hardware o documentación como parte de tu proyecto personal o académico, **por favor referencia como:**
 
-Estudios MA, Molina-Vidal, D.A (2025). EDUNEURA-X1. Disponible en línea: https://github.com/estudiosma/AccelHelp
+MA Electronik, Molina-Vidal, D.A (2025). EDUNEURA-X1. Disponible en línea: https://github.com/estudiosma/AccelHelp
 
 ## ✍️ Autor
 
-**Estudios MA – Ingeniería Electrónica y Biomédica**  
+**MA Electronik – Ingeniería Electrónica y Biomédica**  
 Ing. Danilo Molina, M.Sc  
 🌐 [https://linkfly.to/EstudiosMA](https://linkfly.to/EstudiosMA)
